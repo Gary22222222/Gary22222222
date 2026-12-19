@@ -27,11 +27,11 @@
 **UIUC SSAIL · Research Assistant**  
 🟢 **Ongoing**
 
-Analyzing prefill/decode-disaggregated LLM serving for multi-turn agent workloads to identify compute bottlenecks and latency trade-offs across repeated inference cycles.
+I study how accurately **DynoSim** predicts latency and throughput for multi-turn coding agents running on NVIDIA GH200 GPUs.
 
-Designing workload-level evaluations of prefill/decode placement, throughput, end-to-end latency, and GPU utilization to inform serving optimization; measurements in progress.
+I paired **1,600 SGLang requests** with simulated requests across four concurrency levels. The experiments showed why predicting KV transfer time takes more than knowing how many bytes move.
 
-`LLM serving` `P/D disaggregation` `Agentic workloads`
+`SGLang` `DynoSim` `Prefill/decode disaggregation`
 
 </td>
 <td width="50%" valign="top">
