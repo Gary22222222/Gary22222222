@@ -63,7 +63,7 @@ Identified reward blind spots across base memory, PlugMem, and MAGMA. Evaluated 
 ### EmoSound — Emotion-aware multimodal agents
 
 **Research Assistant · Xi’an Jiaotong-Liverpool University** · Sep–Nov 2025  
-**First author** · [Published paper](https://doi.org/10.1007/978-981-92-3586-5_24) · [CLIP fine-tuning code](https://github.com/Gary22222222/Fine-tuning-part-of-EmoSound)
+**First author** · [Published paper on Springer](https://link.springer.com/chapter/10.1007/978-981-92-3586-5_24) · [CLIP fine-tuning code](https://github.com/Gary22222222/Fine-tuning-part-of-EmoSound)
 
 - Adapted frozen CLIP ViT-B/32 with eight learnable soft prompts and cross-attention to recognize 18 emotions across 1,613 images, achieving **82.44% Top-1 accuracy** and **82.31% macro F1**.
 - Built a VLM/LLM-agent workflow with top-5 semantic retrieval from 287 audio clips and evaluated it in a 10-participant study.
@@ -100,7 +100,7 @@ Identified reward blind spots across base memory, PlugMem, and MAGMA. Evaluated 
 
 ## 🟣 Publication
 
-**EmoSound: A Multimodal AI Agent Framework for Emotion-Aware Audio Accompaniment of Emoticons**
+**[EmoSound: A Multimodal AI Agent Framework for Emotion-Aware Audio Accompaniment of Emoticons](https://link.springer.com/chapter/10.1007/978-981-92-3586-5_24)**
 
 **Sun, J.**, Shi, H., Yin, Z., Mo, W., Ding, H., Hu, Y., Yang, X., & Yan, Y.
 
