@@ -25,7 +25,7 @@
 ### Benchmarking disaggregated LLM serving on NVIDIA GH200
 
 **UIUC SSAIL · Research Assistant** · Aug 2026–Present  
-**Benchmarking project completed** · [dynosim-pd (private)](https://github.com/Gary22222222/dynosim-pd)
+**Benchmarking project completed** · [dynosim-pd](https://github.com/Gary22222222/dynosim-pd)
 
 Benchmarked prefill/decode-disaggregated LLM serving on NVIDIA GH200 GPUs. Paired **1,600 SGLang requests** with DynoSim predictions across eight configurations to compare latency and throughput.
 
