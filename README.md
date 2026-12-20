@@ -16,7 +16,7 @@
   Working across efficient LLM inference, agent memory, and accessible multimodal AI.
 </p>
 
-## 🟣 Current research
+## 🟣 Completed research
 
 <table>
 <tr>
@@ -25,37 +25,29 @@
 ### LLM inference systems
 
 **UIUC SSAIL · Research Assistant**  
-🟢 **Ongoing**
+**Completed** · [dynosim-pd (private)](https://github.com/Gary22222222/dynosim-pd)
 
-I study how accurately **DynoSim** predicts latency and throughput for multi-turn coding agents running on NVIDIA GH200 GPUs.
+Benchmarked prefill/decode-disaggregated LLM serving on NVIDIA GH200 GPUs. Paired **1,600 SGLang requests** with DynoSim predictions across eight configurations to compare latency and throughput.
 
-I paired **1,600 SGLang requests** with simulated requests across four concurrency levels. The experiments showed why predicting KV transfer time takes more than knowing how many bytes move.
+Verified KV transfer sizes across **4,249 attention records** and evaluated transfer-time predictions in **720 held-out trials**.
 
-`SGLang` `DynoSim` `Prefill/decode disaggregation`
+`SGLang` `DynoSim` `GPU profiling`
 
 </td>
 <td width="50%" valign="top">
 
-### Agent memory evolution
+### DARKMEM — The Memory Streetlight Effect
 
 **UIUC · CS546 team research project**  
-🟢 **In progress**
+**Completed** · [CS546 project repository (private)](https://github.com/Gary22222222/cs546-orgmem)
 
-Investigating whether **knowledge organization** helps agents learn to revise stale memories while preserving valid information.
+Studied when LLM agents should edit memory and how rewards affect those decisions. With Qwen3-8B LoRA, damage-aware rewards reduced memory damage on no-edit decisions from **30.4% to 0.5%**, while answer accuracy went from **88.0% to 88.4%**.
 
 `Agent memory` `Reinforcement learning` `Evaluation`
 
 </td>
 </tr>
 </table>
-
-<details>
-<summary><b>Inside the CS546 project — research question & evaluation plan</b></summary>
-
-- Developed a controlled evaluation design comparing flat and semantic memory organizations under matched knowledge and feedback budgets to isolate memory-update effects.
-- Specified reinforcement-learning-based tests across 3 planned benchmarks (STALE, AgentStream, MemoryAgentBench), measuring stale-memory correction and valid-knowledge retention; experiments ongoing.
-
-</details>
 
 ## 🔵 Research & engineering experience
 
