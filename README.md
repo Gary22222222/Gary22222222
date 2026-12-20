@@ -16,7 +16,7 @@
   Working across efficient LLM inference, agent memory, and accessible multimodal AI.
 </p>
 
-## 🟣 Completed research
+## 🔵 Research & engineering experience
 
 <table>
 <tr>
@@ -48,8 +48,6 @@ Studied when LLM agents should edit memory and how rewards affect those decision
 </td>
 </tr>
 </table>
-
-## 🔵 Research & engineering experience
 
 ### Vision-language understanding
 
