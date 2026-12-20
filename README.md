@@ -7,7 +7,7 @@
   &nbsp;
   <a href="mailto:jianghuisun69@gmail.com"><img src="assets/email.svg" height="40" alt="Get in touch"></a>
   &nbsp;
-  <a href="https://gary22222222.github.io/cs409-mp0/assets/Jianghui_Sun_CV.pdf"><img src="assets/resume.svg" height="40" alt="View résumé"></a>
+  <a href="assets/Jianghui_Sun_CV.pdf"><img src="assets/resume.svg" height="40" alt="View résumé"></a>
 </p>
 
 <p align="center">
